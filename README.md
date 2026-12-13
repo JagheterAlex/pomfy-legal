@@ -2,6 +2,6 @@
 
 Privacy Policy, Terms of Service and the support page for Pomfy, served with GitHub Pages:
 
-- https://jagheteralex.github.io/pomfy-legal/
-- https://jagheteralex.github.io/pomfy-legal/privacy/
-- https://jagheteralex.github.io/pomfy-legal/terms/
+- https://pomfy.alexkietov.com/
+- https://pomfy.alexkietov.com/privacy/
+- https://pomfy.alexkietov.com/terms/
